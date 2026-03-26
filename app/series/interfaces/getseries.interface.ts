@@ -1,7 +1,7 @@
 export interface GetSeriesResponse {
   id: number;
-  title: string;
-  genre: string;
-  synopsis: string;
-  image: string;
+  titulo: string;
+  genero: string;
+  sinopsis: string;
+  urlPortada: string;
 }

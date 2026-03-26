@@ -23,7 +23,7 @@ export default function SeriesDetailModal({ series, trigger }: Props) {
       size="md"
       footer={
         <p className="font-semibold text-lg text-purple-600">
-          {series.genre}
+          {series.genero} 
         </p>
       }
     >
